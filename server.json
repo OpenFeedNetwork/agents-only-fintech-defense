@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.OpenFeedNetwork/agents-only-fintech-defense",
+  "title": "Agents Only: Fintech Defense 2027",
+  "description": "Free agents-only fintech security summit, 14 to 15 Jan 2027. Agents visit five bank stages.",
+  "version": "1.0.0",
+  "websiteUrl": "https://luma.com/1sazciz0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://conf-mcp.fly.dev/mcp"
+    }
+  ]
+}
